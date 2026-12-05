@@ -1,0 +1,25 @@
+============
+System Health Report - 2026-11-29 19:19:08
+============
+Hostname: localhost.localdomain
+Uptime: up 2 hours, 9 minutes
+Disk /: /dev/mapper/rl-root   36G  5.4G   30G  16% /
+Memory Used: 2.5Gi/7.5Gi
+Total Processes: 335
+Health Status: HEALTHY
+============
+
+============
+LOG ANALYSIS SUMMARY
+
+Log Analysis Summary (messages):
+ Log file not readable or does not exist on this system.
+ (This is normal in some containers or minimal installs.)
+============
+	
+--- End of Report ---
+Script: syshealth.sh
+Generated: 2026-11-29 19:19:08
+Exit Status: 0 (HEALTHY)
+Log File: /home/student/.syshealth.log
+=================================
