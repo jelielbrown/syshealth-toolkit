@@ -11,6 +11,20 @@ SysHealth is a Bash-based system health monitoring and log analysis toolkit deve
 
 Originally developed as a semester-long academic project at the Rochester Institute of Technology, the toolkit evolved incrementally through multiple development phases, incorporating increasingly advanced scripting, automation, and error-handling mechanisms.
 
+## Demonstrations
+
+### System Health Monitoring
+
+![System Monitoring](~/Downloads/system_monitoring.png)
+
+### Comprehensive Report Generation
+
+![System Report Generation](~/Downloads/system_report.png)
+
+### CLI Documentation
+
+![System CLI Documentation](~/Downloads/system_help.png)
+
 ## Features
 
 - CPU, memory, and disk utilization monitoring
