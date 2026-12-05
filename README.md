@@ -15,15 +15,15 @@ Originally developed as a semester-long academic project at the Rochester Instit
 
 ### System Health Monitoring
 
-![System Monitoring](jelielbrown/syshealth-toolkit/system_monitoring.png)
+![System Monitoring](syshealth-toolkit/system_monitoring.png)
 
 ### Comprehensive Report Generation
 
-![System Report Generation](jelielbrown/syshealth-toolkit/system_report.png)
+![System Report Generation](syshealth-toolkit/system_report.png)
 
 ### CLI Documentation
 
-![System CLI Documentation](jelielbrown/syshealth-toolkit/system_help.png)
+![System CLI Documentation](syshealth-toolkit/system_help.png)
 
 ## Features
 
