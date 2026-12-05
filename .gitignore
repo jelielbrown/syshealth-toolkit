@@ -1,0 +1,13 @@
+# Generated reports
+daily_report_*.txt
+daily_*.txt
+
+# Application logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# macOS metadata
+.DS_Store
