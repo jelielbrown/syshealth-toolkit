@@ -1,0 +1,20 @@
+* 24a5917 (HEAD -> master) Fixed several errors/typos throughout
+* cbfbf59 Fixed typo + initialized OUTPUT_FILE at the beginning of the script
+* c63d082 Updated the main() function
+* 90db6e2 Added the run_mode() dispatcher function
+* a8dab65 Updated the parse_arguments() function
+* e5d2585 Added version() function
+* e0d4f81 Added usage() function
+* 9e5d8fc Fixed professional footer error
+* 51d9e15 Rewrote generate_report() using a here-document for the professional footer
+* 3c179b8 Added logging calls
+* f34298b Added the log_message() function
+* 086333a Added strict mode and trap handlers
+* ba49071 Removed temporary test stub
+* 1d34a68 Added temporary test stub for testing
+* f235a9b Updated the generate_report function
+* 531e1e2 Added analyze_logs function with grep -E regex and counts
+* 177a065 Added missing fi keyword at line 43
+* 457ed37 Updated the main() function
+* b57b06a Added generate_report() function
+* 750e257 Added parse_arguments() function
