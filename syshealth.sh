@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 # ====================================
 # syshealth.sh - System Health & Log Analysis Toolkit
-# Lab 3 - Data Collector
 # Author: Jeliel Brown
 # Date: $(date +%Y-%m-%d)
 # ====================================
@@ -229,7 +228,7 @@ generate_report() {
 	cat << EOF
 	
 --- End of Report ---
-Script: syshealth.sh (Lab 5 - Error Handling & Professional Reports)
+Script: syshealth.sh
 Generated: $CURRENT_DATE
 Exit Status: ${HEALTH_STATUS:-0} ($( [ "${HEALTH_STATUS:-0}" -eq 0 ] && echo "HEALTHY" || echo "UNHEALTHY"))
 Log File: $HOME/.syshealth.log
